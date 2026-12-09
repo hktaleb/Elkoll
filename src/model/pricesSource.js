@@ -1,9 +1,6 @@
 // MODEL (API layer): fetches day-ahead prices. No React or Redux in here.
-//
 // Default source: elprisetjustnu.se (free, no key, Nord Pool data, 15-minute prices).
 // URL pattern: https://www.elprisetjustnu.se/api/v1/prices/YYYY/MM-DD_SE3.json
-// The zone (SE1-SE4) comes from the user's chosen municipality. Override the URL with VITE_PRICES_URL.
-
 const BASE = "https://www.elprisetjustnu.se/api/v1/prices";
 
 // Sample data, used only if the real request fails. The UI then shows a "Demodata" badge.
@@ -13,7 +10,7 @@ const SAMPLE_SEK_PER_KWH = [
 ];
 
 // Prices shown to the user are what they pay per kWh for the electricity itself:
-// spot price + energy tax (36.0 Ã¶re/kWh in 2026, Skatteverket), then 25 % VAT.
+// spot price + energy tax (36.0 öre/kWh in 2026, Skatteverket), then 25 % VAT.
 // Grid fee and the electricity company's markup are personal and are not included.
 export const ENERGY_TAX_SEK_PER_KWH = 0.36;
 export const VAT_FACTOR = 1.25;
