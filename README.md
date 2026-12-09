@@ -15,7 +15,7 @@ What we have done
 Project skeleton: Vite + React, Redux store, routing and a bottom navigation
 Model/Presenter/View separation
 Day-ahead prices fetched from a web API through a Redux async thunk
-Prices include energy tax (36 Ã¶re/kWh, 2026) and 25 % VAT
+Prices include energy tax (36 öre/kWh, 2026) and 25 % VAT
 Price chart with the cheapest and the most expensive hour marked (colour plus text labels)
 Key figures (current price, daily average, most expensive hour)
 Price suggestion (cheapest 2-hour window and estimated saving per appliance run)
