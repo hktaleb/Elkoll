@@ -5,7 +5,7 @@ export default function AppliancesPresenter() {
   return (
     <PlaceholderView
       title="Apparater"
-      planned="Lista dina apparater, lÃ¤gg till nya och boka billigaste tiden."
+      planned="Lista dina apparater, lägg till nya och boka billigaste tiden."
     />
   );
 }
