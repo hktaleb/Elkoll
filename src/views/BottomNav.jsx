@@ -4,7 +4,7 @@ const TABS = [
   { to: "/", label: "Start", end: true },
   { to: "/apparater", label: "Apparater" },
   { to: "/besparing", label: "Besparing" },
-  { to: "/installningar", label: "InstÃ¤llningar" },
+  { to: "/installningar", label: "Inställningar" },
 ];
 
 export default function BottomNav() {
