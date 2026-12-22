@@ -1,5 +1,5 @@
 import { useT } from "../i18n/language.js";
-const MAX = 2.5;
+const MAX = 6.0; // highest threshold the user can choose (kr/kWh)
 
 // VIEW: the "Priströskel" card. Logged out everything is shown but locked (greyed out).
 export default function ThresholdView({ locked, threshold, warn, onThresholdChange, onWarnChange }) {
@@ -47,7 +47,7 @@ export default function ThresholdView({ locked, threshold, warn, onThresholdChan
             style={{ "--fill": `${percent}%` }}
             onChange={(e) => onThresholdChange(Number(e.target.value))}
           />
-          <div className="slider-scale"><span>0.00</span><span>1.25</span><span>2.50</span></div>
+          <div className="slider-scale"><span>0.00</span><span>{(MAX / 2).toFixed(2)}</span><span>{MAX.toFixed(2)}</span></div>
         </div>
 
         <ul className="square-legend">
