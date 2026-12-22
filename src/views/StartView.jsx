@@ -1,7 +1,6 @@
 // VIEW: page layout only. The presenter passes in the finished parts,          
 // so this file does not import or create other views.                          
-export default function StartView({ header, headerStatus, location, status, cha\
-rt, side }) {
+export default function StartView({ header, headerStatus, location, status, chart, side }) {
   return (
     <section className="start-page">                                            
       <div className="settings-head">                                           
