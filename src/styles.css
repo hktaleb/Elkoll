@@ -296,7 +296,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .appliance-table { margin-top: 20px; overflow-x: auto; }
 .appliance-row {
   display: grid; grid-template-columns: 196px 100px 100px 150px 120px minmax(120px, 1fr); align-items: center;
-  min-width: 786px; padding: 14px 12px; border-top: 1px solid var(--line); font-size: 15px; cursor: pointer;
+  min-width: 810px; padding: 14px 12px; border-top: 1px solid var(--line); font-size: 15px; cursor: pointer;
 }
 .appliance-row:hover { background: var(--surface-2); }
 .appliance-row.selected { background: var(--primary-soft); border-radius: 10px; }
